@@ -10,7 +10,7 @@
 <img width="1920" height="954" alt="image" src="https://github.com/user-attachments/assets/3fe4e0fd-3cbf-45c5-9d24-0e014df5618f" />
 <img width="504" height="806" alt="image" src="https://github.com/user-attachments/assets/f8b18bfe-20af-4663-b650-7a0559f68ef9" />
 
-##Prompts
+## Prompts
 
 # Para pantalla_ini.dart:
 Puedes darme el codigo de la pantalla: pantalla_ini.dart, con estas caracteristicas:
